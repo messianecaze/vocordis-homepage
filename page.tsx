@@ -15,7 +15,7 @@ export default function Home() {
           <img src="/logo-mark.png" alt="" />
           <h1 className="lockup-wordmark">VoCordis</h1>
           <span className="lockup-rule" aria-hidden="true" />
-          <p className="lockup-tagline"> Revealing Purpose</p>
+          <p className="lockup-tagline">  Revealing Purpose</p>
         </div>
         <p className="hero-subtitle">Empowering those who help others discover their calling</p>
         <p className="hero-text">A story-based methodology, a certification pathway and an AI-supported Workbench for guides, and for the organizations that form people</p>
