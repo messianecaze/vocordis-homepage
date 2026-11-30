@@ -1,3 +1,4 @@
+import { BECOME_COACH_HREF, BECOME_COACH_LABEL } from "../content/links";
 import type { Metadata } from "next";
 import { TreeIcon } from "../components/PurposeTree";
 
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
    burgundy wind, rain and soil = Optimal Environments. */
 function Glyph({ part }: { part: "desires" | "modes" | "env" }) {
   return (
-    <div className="pattern-glyph" style={{ width: 30 }}>
+    <div className="pattern-glyph" style={{ width: 140 }}>
       <TreeIcon part={part} />
     </div>
   );
@@ -101,7 +102,7 @@ export default function MethodologyPage() {
         <h2 className="heading">Ready to reveal purpose?</h2>
         <hr className="rule" />
         <div className="btn-row">
-          <a href="https://app.vocordis.com/signup" className="btn btn-primary">Create a VoCordis account</a>
+          <a href={BECOME_COACH_HREF} className="btn btn-primary">{BECOME_COACH_LABEL}</a>
           <a href="mailto:contact@vocordis.com" className="btn btn-ghost">Talk to our team</a>
         </div>
       </section>

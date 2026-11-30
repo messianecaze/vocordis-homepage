@@ -1,4 +1,5 @@
 "use client";
+import { BECOME_COACH_HREF, BECOME_COACH_LABEL, SIGN_IN_HREF } from "../content/links";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -48,8 +49,8 @@ export function SiteNav() {
           ))}
         </ul>
         <div className="nav-actions">
-          <a href="https://app.vocordis.com/login" className="nav-link">Sign in</a>
-          <a href="https://app.vocordis.com/signup" className="btn btn--sm btn-primary">Create a VoCordis account</a>
+          <a href={SIGN_IN_HREF} className="nav-link">Sign in</a>
+          <a href={BECOME_COACH_HREF} className="btn btn--sm btn-primary">{BECOME_COACH_LABEL}</a>
         </div>
       </div>
     </nav>
