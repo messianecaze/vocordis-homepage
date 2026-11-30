@@ -9,10 +9,10 @@ import { PurposeTree } from "./components/PurposeTree";
 export default function Home() {
   return (
     <>
-      {/* 1. HERO — parchment, a faint hand-drawn version of the stained-glass mark behind the text (Nov 2026) */}
+      {/* 1. HERO — parchment, a faint pen sketch of the stained-glass mark behind the text (Nov 2026) */}
       <section className="hero-plain">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="hero-glass" src="/tree/hand/glass.svg" alt="" aria-hidden="true" />
+        <img className="hero-glass" src="/tree/hand/stained-glass.svg" alt="" aria-hidden="true" />
         <div className="hero-plain-inner">
           <div className="hero-plain-text">
             <h1 className="hero-wordmark">VoCordis</h1>
@@ -21,7 +21,7 @@ export default function Home() {
             <p className="hero-text">Every person&apos;s purpose is already written in their story. VoCordis equips guides to help them read it.</p>
             <div className="btn-row btn-row--start">
               <a href={BECOME_COACH_HREF} className="btn btn-primary">{BECOME_COACH_LABEL}</a>
-              <a href="mailto:contact@vocordis.com" className="btn btn-ghost">Talk to our team</a>
+              <a href={SIGN_IN_HREF} className="btn btn-ghost">Sign in</a>
             </div>
           </div>
         </div>
@@ -35,7 +35,7 @@ export default function Home() {
             <div className="path">
               <h3 className="card-title">For Guides</h3>
               <p className="card-who">Coaches, mentors, counselors, and anyone who accompanies others</p>
-              <p className="card-text">Train in the methodology and use the Workbench with the people you serve.</p>
+              <p className="card-text">Train in the methodology and use the Workbench with the people you serve</p>
               <div className="path-links">
                 <a href={BECOME_COACH_HREF} className="btn btn-primary">{BECOME_COACH_LABEL}</a>
               </div>
@@ -43,7 +43,7 @@ export default function Home() {
             <div className="path">
               <h3 className="card-title">For Organizations</h3>
               <p className="card-who">Schools, universities, and formation programs</p>
-              <p className="card-text">Bring the methodology to your community and equip your own team to guide.</p>
+              <p className="card-text">Bring the methodology to your community and equip your own team to guide</p>
               <div className="path-links">
                 <Link href="/organizations" className="btn btn-ghost">For organizations</Link>
                 <a href="mailto:contact@vocordis.com" className="text-link">Talk to our team</a>
@@ -70,7 +70,7 @@ export default function Home() {
             Source: Harvard Graduate School of Education, Making Caring Common,{" "}
             <a href="https://www.mcc.gse.harvard.edu/reports/on-edge/" target="_blank" rel="noopener noreferrer"><em>On Edge</em> (2023)</a>
           </p>
-          <p className="statement statement--on-dark figures-statement">Most people have never been helped to understand who they are and what they are made to offer.</p>
+          <p className="statement statement--on-dark figures-statement">Most people have never been helped to understand who they are and what they are made to offer</p>
         </div>
       </section>
 
@@ -99,7 +99,7 @@ export default function Home() {
             <li className="journey-step">
               <span className="journey-num" aria-hidden="true">II.</span>
               <h3 className="card-title">Identify the pattern</h3>
-              <p className="card-text">The guide, supported by the Workbench, surfaces what recurs across the stories.</p>
+              <p className="card-text">The guide, supported by the Workbench, surfaces what recurs across the stories</p>
             </li>
             <li className="journey-step">
               <span className="journey-num" aria-hidden="true">III.</span>
@@ -133,7 +133,7 @@ export default function Home() {
       {/* 8. CALL TO ACTION */}
       <section className="section section--navy center">
         <h2 className="heading">Ready to reveal purpose?</h2>
-        <p className="lead" style={{ maxWidth: "440px", marginTop: "1.25rem", marginBottom: "2.5rem" }}>Join the VoCordis community of guides and organizations helping people discover their unique calling.</p>
+        <p className="lead" style={{ maxWidth: "440px", marginTop: "1.25rem", marginBottom: "2.5rem" }}>Join the VoCordis community of guides and organizations helping people discover their unique calling</p>
         <div className="btn-row">
           <a href={BECOME_COACH_HREF} className="btn btn-primary">{BECOME_COACH_LABEL}</a>
           <a href={SIGN_IN_HREF} className="btn btn-ghost">Sign in to your account</a>

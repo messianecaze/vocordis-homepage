@@ -1021,7 +1021,7 @@ input:focus-visible {
   transform: translateY(-50%);
   width: 640px;
   height: auto;
-  opacity: 0.14;
+  opacity: 0.08;
   pointer-events: none;
 }
 .hero-plain-inner {
@@ -1061,7 +1061,7 @@ input:focus-visible {
 }
 @media (max-width: 820px) {
   .hero-plain { padding: 3.5rem 1.25rem 3rem; }
-  .hero-glass { width: 420px; right: -200px; opacity: 0.1; }
+  .hero-glass { width: 420px; right: -200px; opacity: 0.06; }
 }
 
 /* Left-aligned section headings, for variety */
@@ -1235,4 +1235,17 @@ input:focus-visible {
   .pplate-bottom { order: -1; }
   .pplate-item, .pplate-item--right, .pplate-item--left { margin: 0 auto; text-align: center; padding: 0; }
   .pplate-item--right .ppart-text, .pplate-item--left .ppart-text { margin: 0 auto; }
+}
+
+/* The italic V leans right and sits inside its box: pull the wordmark left so it
+   lines up with the tagline and the text below */
+.hero-plain .hero-wordmark {
+  margin-left: -0.06em;
+}
+.nav-tagline {
+  padding-left: 0.1rem;
+}
+/* "Revealing Purpose" starts under the V's left stroke rather than under its fine serif */
+.hero-plain .hero-tagline {
+  padding-left: calc(clamp(4rem, 9vw, 6.5rem) * 0.06);
 }
