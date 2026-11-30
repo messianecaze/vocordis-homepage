@@ -1,3 +1,4 @@
+import { BECOME_COACH_HREF, BECOME_COACH_LABEL, SIGN_IN_HREF } from "./content/links";
 import Link from "next/link";
 import { PurposeTree } from "./components/PurposeTree";
 
@@ -8,8 +9,10 @@ import { PurposeTree } from "./components/PurposeTree";
 export default function Home() {
   return (
     <>
-      {/* 1. HERO — parchment, the hand-drawn tree beside the wordmark (Nov 2026) */}
+      {/* 1. HERO — parchment, a faint hand-drawn version of the stained-glass mark behind the text (Nov 2026) */}
       <section className="hero-plain">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="hero-glass" src="/tree/hand/glass.svg" alt="" aria-hidden="true" />
         <div className="hero-plain-inner">
           <div className="hero-plain-text">
             <h1 className="hero-wordmark">VoCordis</h1>
@@ -17,12 +20,10 @@ export default function Home() {
             <p className="hero-subtitle">Empowering those who help others discover their calling</p>
             <p className="hero-text">Every person&apos;s purpose is already written in their story. VoCordis equips guides to help them read it.</p>
             <div className="btn-row btn-row--start">
-              <a href="https://app.vocordis.com/signup" className="btn btn-primary">Create a VoCordis account</a>
+              <a href={BECOME_COACH_HREF} className="btn btn-primary">{BECOME_COACH_LABEL}</a>
               <a href="mailto:contact@vocordis.com" className="btn btn-ghost">Talk to our team</a>
             </div>
           </div>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="hero-tree" src="/tree/hand/tree.svg" alt="" aria-hidden="true" />
         </div>
       </section>
 
@@ -36,7 +37,7 @@ export default function Home() {
               <p className="card-who">Coaches, mentors, counselors, and anyone who accompanies others</p>
               <p className="card-text">Train in the methodology and use the Workbench with the people you serve.</p>
               <div className="path-links">
-                <a href="https://app.vocordis.com/signup" className="btn btn-primary">Create a VoCordis account</a>
+                <a href={BECOME_COACH_HREF} className="btn btn-primary">{BECOME_COACH_LABEL}</a>
               </div>
             </div>
             <div className="path">
@@ -91,17 +92,17 @@ export default function Home() {
           <h2 className="heading heading--left">From stories to purpose</h2>
           <ol className="journey">
             <li className="journey-step">
-              <span className="journey-num" aria-hidden="true">i.</span>
+              <span className="journey-num" aria-hidden="true">I.</span>
               <h3 className="card-title">Share stories</h3>
               <p className="card-text">Moments when the person felt most alive and fully themselves</p>
             </li>
             <li className="journey-step">
-              <span className="journey-num" aria-hidden="true">ii.</span>
+              <span className="journey-num" aria-hidden="true">II.</span>
               <h3 className="card-title">Identify the pattern</h3>
               <p className="card-text">The guide, supported by the Workbench, surfaces what recurs across the stories.</p>
             </li>
             <li className="journey-step">
-              <span className="journey-num" aria-hidden="true">iii.</span>
+              <span className="journey-num" aria-hidden="true">III.</span>
               <h3 className="card-title">Receive the report</h3>
               <p className="card-text">A clear portrait of who the person is, a compass for life, career, and decisions</p>
             </li>
@@ -134,8 +135,8 @@ export default function Home() {
         <h2 className="heading">Ready to reveal purpose?</h2>
         <p className="lead" style={{ maxWidth: "440px", marginTop: "1.25rem", marginBottom: "2.5rem" }}>Join the VoCordis community of guides and organizations helping people discover their unique calling.</p>
         <div className="btn-row">
-          <a href="https://app.vocordis.com/signup" className="btn btn-primary">Create a VoCordis account</a>
-          <a href="https://app.vocordis.com/login" className="btn btn-ghost">Sign in to your account</a>
+          <a href={BECOME_COACH_HREF} className="btn btn-primary">{BECOME_COACH_LABEL}</a>
+          <a href={SIGN_IN_HREF} className="btn btn-ghost">Sign in to your account</a>
         </div>
       </section>
     </>

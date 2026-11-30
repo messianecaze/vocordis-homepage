@@ -26,20 +26,32 @@ function Drawing({ part, className }: { part: Part; className?: string }) {
 /* Also used on the Methodology page so both pages share the same drawings. */
 export { Drawing as TreeIcon };
 
+function Part({ part, align }: { part: Part; align: "left" | "right" | "center" }) {
+  const it = items.find((i) => i.part === part)!;
+  return (
+    <div className={`pplate-item pplate-item--${align}`}>
+      <p className="ppart-where">{it.where}</p>
+      <h3 className="ppart-title">{it.title}</h3>
+      <p className="ppart-text">{it.text}</p>
+      {it.note && <p className="ppart-text ppart-note">{it.note}</p>}
+    </div>
+  );
+}
+
+/* The whole tree, with each part named beside it, as on the report's statement page:
+   Modes level with the crown, Optimal Environments level with the wind, Core Desires under the roots. */
 export function PurposeTree() {
   return (
-    <ol className="pparts" aria-label="The three dimensions of the Purpose Pattern">
-      {items.map((it) => (
-        <li key={it.part} className="ppart">
-          <div className="ppart-art">
-            <Drawing part={it.part} />
-          </div>
-          <p className="ppart-where">{it.where}</p>
-          <h3 className="ppart-title">{it.title}</h3>
-          <p className="ppart-text">{it.text}</p>
-          {it.note && <p className="ppart-text ppart-note">{it.note}</p>}
-        </li>
-      ))}
-    </ol>
+    <div className="pplate" role="group" aria-label="The three dimensions of the Purpose Pattern">
+      <div className="pplate-left"><Part part="modes" align="right" /></div>
+      <div className="pplate-art" aria-hidden="true">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="pplate-wide" src="/tree/hand/plate.svg" alt="" />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="pplate-narrow" src="/tree/hand/tree.svg" alt="" />
+      </div>
+      <div className="pplate-right"><Part part="env" align="left" /></div>
+      <div className="pplate-bottom"><Part part="desires" align="center" /></div>
+    </div>
   );
 }

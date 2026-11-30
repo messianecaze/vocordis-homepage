@@ -1,3 +1,4 @@
+import { BECOME_COACH_HREF, BECOME_COACH_LABEL, SIGN_IN_HREF } from "../content/links";
 import Link from "next/link";
 import { MarkReversed } from "./Icons";
 
@@ -14,12 +15,10 @@ export function SiteFooter() {
         <a href="mailto:contact@vocordis.com">Contact</a>
       </div>
       <div className="footer-links">
-        <a href="https://app.vocordis.com/login">Sign in</a>
-        <a href="https://app.vocordis.com/signup">Create a VoCordis account</a>
+        <a href={SIGN_IN_HREF}>Sign in</a>
+        <a href={BECOME_COACH_HREF}>{BECOME_COACH_LABEL}</a>
       </div>
-      <div className="footer-small" style={{ marginBottom: "1.5rem" }}>
-        <a href="https://app.vocordis.com/login?password=1">Sign in with a password</a>
-      </div>
+      <div style={{ marginBottom: "1.5rem" }} />
       <p className="footer-small">
         © 2026 VoCordis. All rights reserved. · <Link href="/privacy">Privacy</Link>
       </p>

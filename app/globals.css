@@ -1009,16 +1009,26 @@ input:focus-visible {
 
 /* Hero: parchment, wordmark and text beside the tree */
 .hero-plain {
-  padding: 5rem 1.5rem 4rem;
+  position: relative;
+  overflow: hidden;
+  padding: 6rem 1.5rem 5.5rem;
   border-bottom: 1px solid var(--border);
+}
+.hero-glass {
+  position: absolute;
+  right: -120px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 640px;
+  height: auto;
+  opacity: 0.14;
+  pointer-events: none;
 }
 .hero-plain-inner {
   max-width: 1120px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 3rem;
-  align-items: center;
+  position: relative;
 }
 .hero-plain .hero-wordmark {
   color: var(--navy);
@@ -1049,16 +1059,9 @@ input:focus-visible {
   max-width: 520px;
   margin: 0 0 2.25rem;
 }
-.hero-tree {
-  width: 100%;
-  max-width: 440px;
-  height: auto;
-  justify-self: center;
-}
 @media (max-width: 820px) {
   .hero-plain { padding: 3.5rem 1.25rem 3rem; }
-  .hero-plain-inner { grid-template-columns: 1fr; gap: 2rem; }
-  .hero-tree { max-width: 280px; order: -1; }
+  .hero-glass { width: 420px; right: -200px; opacity: 0.1; }
 }
 
 /* Left-aligned section headings, for variety */
@@ -1201,4 +1204,35 @@ input:focus-visible {
 }
 .heading + .lead {
   margin-top: 1rem;
+}
+
+/* The Purpose Pattern: the whole tree, its parts named around it (as in the report) */
+.pplate {
+  --art: 400px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--art) minmax(0, 1fr);
+  max-width: 940px;
+  margin: 0 auto;
+}
+.pplate-art img { display: block; width: 100%; height: auto; }
+.pplate-narrow { display: none !important; }
+/* labels level with the gold lines in the drawing: crown at 190/1080, wind at 605/1080 */
+.pplate-left { padding-top: calc(var(--art) * 1.08 * 190 / 1080 - 0.75rem); }
+.pplate-right { padding-top: calc(var(--art) * 1.08 * 605 / 1080 - 0.75rem); }
+.pplate-bottom { grid-column: 1 / -1; padding-top: 0.75rem; }
+.pplate-item { max-width: 250px; }
+.pplate-item--right { margin-left: auto; text-align: right; padding-right: 0.5rem; }
+.pplate-item--left { text-align: left; padding-left: 0.5rem; }
+.pplate-item--center { margin: 0 auto; text-align: center; }
+.pplate-item--right .ppart-text { margin: 0 0 0 auto; }
+.pplate-item--left .ppart-text { margin: 0; }
+@media (max-width: 760px) {
+  .pplate { grid-template-columns: 1fr; gap: 2rem; }
+  .pplate-art { order: -1; max-width: 300px; margin: 0 auto; }
+  .pplate-wide { display: none !important; }
+  .pplate-narrow { display: block !important; }
+  .pplate-left, .pplate-right, .pplate-bottom { padding: 0; }
+  .pplate-bottom { order: -1; }
+  .pplate-item, .pplate-item--right, .pplate-item--left { margin: 0 auto; text-align: center; padding: 0; }
+  .pplate-item--right .ppart-text, .pplate-item--left .ppart-text { margin: 0 auto; }
 }
