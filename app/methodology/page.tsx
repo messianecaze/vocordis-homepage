@@ -13,7 +13,7 @@ export const metadata: Metadata = {
    burgundy wind, rain and soil = Optimal Environments. */
 function Glyph({ part }: { part: "desires" | "modes" | "env" }) {
   return (
-    <div className="pattern-glyph" style={{ width: 30 }}>
+    <div className="pattern-glyph" style={{ width: 140 }}>
       <TreeIcon part={part} />
     </div>
   );
